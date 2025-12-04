@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/fit_gray">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Set Your Goals"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/fit_dark_green"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/inputDailySteps"
+            android:hint="Daily Steps Goal"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/input_bg"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/inputWaterIntake"
+            android:hint="Water Intake Goal (ml)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/input_bg"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnSaveGoals"
+            android:text="Save Goals"
+            android:layout_marginTop="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/btn_green"
+            android:textColor="@color/fit_white" />
+
+    </LinearLayout>
+</ScrollView>

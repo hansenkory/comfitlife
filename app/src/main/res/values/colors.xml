@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="fit_gray">#F2F2F2</color>
+    <color name="fit_dark_green">#007E33</color>
+    <color name="fit_white">#FFFFFF</color>
+    <color name="fit_text">#333333</color>
+    <color name="fit_accent">#2E7D32</color>
+
+    <!-- ⭐ Tambahkan ini untuk menghilangkan error -->
+    <color name="fit_light_gray">#E5E5E5</color>
+    <color name="fit_green">#4CAF50</color>
+
+</resources>

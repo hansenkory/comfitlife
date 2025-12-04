@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+
+    <application
+        android:allowBackup="true"
+        android:label="FitLife"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <activity
+            android:name=".activities.LoadingActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <activity android:name=".activities.LoginActivity" android:exported="false"/>
+        <activity android:name=".activities.RegisterActivity" android:exported="false"/>
+        <activity android:name=".activities.ForgotPasswordActivity" android:exported="false"/>
+        <activity android:name=".activities.DashboardActivity" android:exported="false"/>
+        <activity android:name=".activities.SetGoalsActivity" android:exported="false"/>
+        <activity android:name=".activities.TrackingActivityActivity" android:exported="false"/>
+        <activity android:name=".activities.MonitoringEatingActivity" android:exported="false"/>
+        <activity android:name=".activities.WeeklyReportActivity" android:exported="false"/>
+        <activity android:name=".activities.NotificationActivity" android:exported="false"/>
+        <activity android:name=".activities.NotificationDetailActivity" />
+        <activity android:name=".activities.ProgressActivity" android:exported="false" />
+        <activity android:name=".activities.RecipeLibraryActivity" android:exported="false" />
+
+
+
+        <activity android:name=".activities.TodayPlanActivity" android:exported="false"/>
+    </application>
+
+</manifest>

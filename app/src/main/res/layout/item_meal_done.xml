@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:background="#EFEFEF"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="12dp"
+    android:elevation="3dp">
+
+    <TextView
+        android:id="@+id/txtMeal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Meal name"
+        android:textSize="16sp"
+        android:textColor="@color/black" />
+
+    <Button
+        android:layout_width="70dp"
+        android:layout_height="40dp"
+        android:text="Done"
+        android:backgroundTint="#5FA36E"
+        android:textColor="@color/white" />
+
+</LinearLayout>
